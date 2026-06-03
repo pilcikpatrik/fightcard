@@ -1,7 +1,13 @@
 import { authMiddleware } from "@clerk/nextjs";
 
 export default authMiddleware({
-  publicRoutes: ["/"],
+  publicRoutes: [
+    "/",
+    "/api/webhook",
+    "/card/:id",
+    "/fight/:id",
+    "/profile/:id",
+  ],
 });
 
 export const config = {
